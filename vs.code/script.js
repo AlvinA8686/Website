@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // --- Typewriter Effect for Hero Subtitle ---
+    // --- Typewriter Effect for subtitle ---
     const subtitleElement = document.getElementById('subtitle');
     const textToType = "A developer building creative solutions.";
     let index = 0;
@@ -35,6 +35,11 @@ document.addEventListener('DOMContentLoaded', function() {
     // Start the effect after a short delay
     setTimeout(typeWriter, 500);
 
+});
+//swiper function for sections
+const swiper = new Swiper('.swiper', {
+  speed: 400,
+  spaceBetween: 100,
 });
 
 // Add CSS for the blinking cursor (can also be in style.css)
