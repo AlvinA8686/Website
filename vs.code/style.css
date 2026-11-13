@@ -197,6 +197,23 @@ p {
     color: var(--accent-color);
 }
 
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin-top: 1.25rem;
+}
+
+.project-tech li {
+    padding: 0.25rem 0.8rem;
+    border: 1px solid var(--accent-color);
+    border-radius: 999px;
+    color: var(--text-color);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
 .project-links {
     margin-top: 1.5rem;
 }
@@ -213,6 +230,74 @@ p {
 
 .project-links a:hover {
     background-color: var(--accent-color);
+}
+
+/* --- Finished project carousel --- */
+.project-carousel {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    align-items: center;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#finished-projects {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    align-items: center;
+    overflow: hidden;
+    padding: 1rem 0;
+    -webkit-mask-image: linear-gradient(to right, transparent, black 18%, black 82%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 18%, black 82%, transparent);
+}
+
+#finished-projects .project-card {
+    grid-area: 1 / 1;
+    width: 62%;
+    justify-self: center;
+    min-width: 0;
+    transition: none;
+    transform-origin: center;
+    overflow-wrap: anywhere;
+}
+
+.project-arrow {
+    width: 44px;
+    height: 44px;
+    border: none;
+    background: transparent;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.project-arrow:hover {
+    color: var(--accent-color);
+}
+
+.project-arrow:focus-visible {
+    outline: 2px solid var(--text-color);
+    outline-offset: 4px;
+}
+
+.project-position {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .project-carousel { gap: 0.5rem; grid-template-columns: 44px minmax(0, 1fr) 44px; }
+    #finished-projects {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        -webkit-mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+        mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+    }
+    #finished-projects .project-card { padding: 1rem; width: 76%; }
+    .project-prev { grid-column: 1; grid-row: 2; }
+    .project-next { grid-column: 3; grid-row: 2; }
+    .project-position { grid-column: 2; grid-row: 2; }
 }
 
 /* --- Skills Section --- */

@@ -55,29 +55,6 @@
             </p>
         </section>
 
-        <section id = "Clubs and Experience">
-            <h2>Clubs and Experience</h2>
-            <div class="swiper">
-                <!-- Additional required wrapper -->
-                <div class="swiper-wrapper">
-                    <!-- Slides -->
-                    <div class="swiper-slide">Slide 1</div>
-                    <div class="swiper-slide">Slide 2</div>
-                    <div class="swiper-slide">Slide 3</div>
-                    ...
-                </div>
-                <!-- If we need pagination -->
-                <div class="swiper-pagination"></div>
-
-                <!-- If we need navigation buttons -->
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
-
-                <!-- If we need scrollbar -->
-                <div class="swiper-scrollbar"></div>
-                </div>
-
-        </section>
         <section id="ongProg">
             <h2>Ongoing Projects</h2>
             <h3 style="text-align: center; padding-bottom: 15px;" > Here are some projects that I am currently working on/will work on soon</h3>
@@ -100,7 +77,9 @@
             
             <h2>Finished Projects</h2>
             
-            <div class="project-container">
+            <div class="project-carousel" role="region" aria-roledescription="carousel" aria-label="Finished projects">
+                <button class="project-arrow project-prev" type="button" aria-label="Previous project" aria-controls="finished-projects">&#8592;</button>
+            <div class="project-container" id="finished-projects">
                 <div class="project-card">
                     <h3>Stock and finances tracker</h3>
                     <p> 
@@ -108,6 +87,9 @@
                         spending with dynamic bar charts.The app also features a stock tracker using the Polygon.io API and an AI assistant
                         powered by Google's Gemini API for financial questions. It's a comprehensive tool for understanding your finances.
                     </p>
+                    <ul class="project-tech" aria-label="Technologies used">
+                        <li>Java</li>
+                    </ul>
                     <div class="project-links">
                         <a href="https://github.com/AlvinA8686/Finance-App" target="_blank">Source Code</a>
                     </div>
@@ -120,9 +102,15 @@
                         This helped strengthen my understanding of object oriented programming by giving me a visual understanding of 
                         my code when I created parts and used scripts in them
                     </p>
+                    <ul class="project-tech" aria-label="Technologies used">
+                        <li>Lua</li>
+                    </ul>
                     <div class="project-links">
                     </div>
                 </div>
+            </div>
+                <button class="project-arrow project-next" type="button" aria-label="Next project" aria-controls="finished-projects">&#8594;</button>
+                <p class="project-position" aria-live="polite" aria-atomic="true"></p>
             </div>
         </section>
 
