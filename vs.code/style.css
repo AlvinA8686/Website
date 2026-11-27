@@ -197,6 +197,12 @@ p {
     color: var(--accent-color);
 }
 
+.project-date {
+    color: var(--text-color);
+    font-size: 0.9rem;
+    margin: -0.5rem 0 1rem;
+}
+
 .project-tech {
     display: flex;
     flex-wrap: wrap;
